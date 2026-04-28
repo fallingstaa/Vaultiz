@@ -87,4 +87,4 @@ Designed for student productivity and academic organization
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/your-username/mini-folderly.git
-cd mini-folderly
+cd Vaultizz
