@@ -1,50 +1,90 @@
-# Welcome to your Expo app 👋
+# 📱 Mini Folderly
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Mini Folderly is a **React Native (Expo) mobile application** designed to help students manage their academic life in one unified system.  
+It integrates tasks, courses, schedules, and calendar events using Firebase for real-time data synchronization.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Features
 
-   ```bash
-   npm install
-   ```
+### 🏠 Home Dashboard
+- Student profile card (customizable)
+- Quick access to tasks
 
-2. Start the app
+### ✅ Task Management (To-Do)
+- Full CRUD system (Create, Read, Update, Delete)
+- Task labeling (Course or Custom Label)
+- Optional deadlines
 
-   ```bash
-   npx expo start
-   ```
+### 📁 Course System
+- Create and manage courses
+- Organize study materials per course
+- Link tasks, study sets, and resources
 
-In the output, you'll find options to open the app in a
+### 📚 Study Tools
+- Flashcard-based study sets
+- Term and definition system per course
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 📅 Calendar System
+- Monthly calendar view
+- Event creation with date & time
+- Visual indicators for tasks and events
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 🗓️ Schedule System
+- Weekly planner (Mon–Sun)
+- Time-based scheduling
+- Combines course and manual schedules
 
-## Get a fresh project
+### ⚙️ Settings
+- Profile card customization
+- Account management
+- App preferences
 
-When you're ready, run:
+---
 
+## 🛠️ Tech Stack
+
+- React Native (Expo)
+- Firebase (Authentication + Firestore)
+- Figma (UI/UX Design)
+- Custom Hooks Architecture
+- Feature-based modular structure
+
+---
+
+2. Install dependencies
+npm install
+3. Start the project
+npx expo start
+📱 APK Installation (Testing Version)
+Download the APK file
+Install on Android device
+Enable “Install unknown apps” if required
+Open the application and login
+🧠 Architecture Overview
+
+The app follows a modular feature-based architecture:
+
+UI Layer → Custom Hooks → Service Layer → Firebase
+Firebase → Hooks → UI (Real-time updates)
+
+This ensures:
+
+Clean separation of logic
+Scalability
+Maintainable code structure
+👨‍💻 Author
+
+Developed as a Semester 7 Software Engineering Project
+
+📌 Notes
+Built with Firebase real-time database
+Fully functional APK tested on Android devices
+Designed for student productivity and academic organization
+
+## ⚙️ Installation
+
+### 1. Clone the repository
 ```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+git clone https://github.com/your-username/mini-folderly.git
+cd mini-folderly
